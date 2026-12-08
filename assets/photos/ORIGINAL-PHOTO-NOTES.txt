@@ -1,0 +1,7 @@
+Displayed asset: lucky-black-jacket-original.png
+Source: IMAGES/profile.png, the supplied black-jacket photograph.
+Method: deterministic near-white background flood-fill mask, with separate cleanup of the enclosed gap beside the right arm.
+Crop bounds: (280, 304, 682, 1570).
+All RGB pixels remain identical to the source photograph.
+No AI face/body generation, retouching, RGB resampling, or color adjustment.
+The complete visible person, including hair and both shoes, is retained.

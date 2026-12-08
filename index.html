@@ -1,381 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Professional portfolio website template - Modern minimalist design">
-    <meta name="keywords" content="portfolio, professional, designer, developer, minimalist">
-    <meta name="author" content="Your Name">
-    <title>Your Name - Professional Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102c40">
+<meta name="description" content="Lucky Landson — Informatics graduate building practical web applications, exploring AI, and connecting people with technology. Based in Gresik, Indonesia."><meta name="author" content="Lucky Landson">
+<meta property="og:title" content="Lucky Landson — Build. Connect. Solve."><meta property="og:description" content="Web development, software engineering, and a curiosity for people. Explore my work and the thinking behind it."><meta property="og:type" content="website">
+<title>Lucky Landson — Developer & People Person</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="hero.css?v=black-jacket-original-1"><script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Loading Screen -->
-    <div id="loading-screen">
-        <div class="loading-spinner"></div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">Lucky Landson</a>
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#portfolio" class="nav-link">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content fade-in">
-                <h1 class="hero-title">Lucky Landson</h1>
-                <p class="hero-subtitle">Informatics Fresh Graduate</p>
-                <p class="hero-description">Technology & Problem-Solving | Software Engineering • Web Development • AI Enthusiast.</p>
-                <a href="#portfolio" class="cta-button">View Projects</a>
-            </div>
-        </div>
-        <div class="hero-scroll-indicator">
-            <div class="scroll-arrow"></div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text fade-in">
-                    <h2 class="section-title">About Me</h2>
-                    <p class="about-description">
-                        Fresh Graduate in Informatics focused on technology,problem-solving, and practical digital solutions. 
-                        My academic journey has built my foundation in web development, backend systems, databases, and AI-based solutions..
-                    </p>
-                    <p class="about-description">
-                        Beyond technology, my experiences have strengthened my communication,teamwork, leadership, and adaptability.
-                        I enjoy understanding problems, learning from different perspectives, and turning challenges into practical solutions.
-                    </p>
-                </div>
-                <div class="about-image fade-in">
-                    <img src="IMAGES/profile5.png"  alt="Profile Picture" class="profile-image">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-        <div class="container">
-            <h2 class="section-title fade-in">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-python-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">Python</h3>
-                    <p class="skill-description">Python Basic · Object-Oriented Programming · Data Processing · File & Data Handling · API/Backend · AI & NLP</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-php-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">PHP</h3>
-                    <p class="skill-description">PHP Basic · Web Programming · Server-Side Programming · CRUD · Database Integration · Session & Authentication</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-java-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">Java</h3>
-                    <p class="skill-description">Java Basic · Object-Oriented Programming · Exception Handling · Collections · File Handling</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-javascript-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">JavaScript</h3>
-                    <p class="skill-description">JavaScript Basic · DOM Manipulation · Event Handling · Asynchronous Programming · AJAX/API · Web Interaction</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-html5-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">HTML</h3>
-                    <p class="skill-description">HTML Basic · Document Structure · Semantic HTML · Forms · Tables · Multimedia · Web Accessibility</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-css3-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">CSS</h3>
-                    <p class="skill-description">CSS Basic · Box Model · Layout · Flexbox · Grid · Responsive Design · Animation & Styling</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-azuresqldatabase-plain colored"></i>
-                    </div>
-                    <h3 class="skill-title">SQL</h3>
-                    <p class="skill-description">Basic SQL · Relational Database · Query · Database Design · CRUD · Joins & Relationships · Data Manipulation</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="devicon-react-original colored"></i>
-                    </div>
-                    <h3 class="skill-title">ReactJs</h3>
-                    <p class="skill-description">React Basic · Components · JSX · Props & State · Event Handling · Hooks · API Integration</p>
-                </div>
-                <div class="skill-card fade-in">
-                     <div class="skill-icon">
-                        <i class="fa-solid fa-bolt"></i>
-                    </div>
-                    <h3 class="skill-title">FastApi</h3>
-                    <p class="skill-description">API Basic · Routing · Request & Response · REST API · Data Validation · Database Integration</p>
-                </div>
-                </div>
-            </div>
-    </section>
-
-    <!-- Portfolio Section -->
-<section id="portfolio" class="portfolio section">
-    <div class="container">
-
-        <h2 class="section-title fade-in">Featured Projects</h2>
-
-        <!-- Portfolio Grid -->
-        <div class="portfolio-grid">
-
-            <!-- Project 1 -->
-            <div class="portfolio-item fade-in">
-
-                <div class="portfolio-image">
-                    <img 
-                        src="IMAGES/Project1.png" 
-                        alt="Project 1"
-                    >
-
-                    <div class="portfolio-overlay">
-                        <a 
-                            href="#" 
-                            class="portfolio-link"
-                            aria-label="View Project"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-
-                <div class="portfolio-content">
-
-                    <h3 class="portfolio-title">
-                       Digital Information Board
-                    </h3>
-
-                    <p class="portfolio-description">
-                        Developed a web-based information system to centralize operational 
-                        announcements and provide a more structured and accessible information channel.
-                    </p>
-
-                    <div class="portfolio-tags">
-                        <span class="tag">PHP</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">HTML</span>
-                        <span class="tag">Bootstrap</span>
-                        <span class="tag">Sql</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Project 2 -->
-            <div class="portfolio-item fade-in">
-
-                <div class="portfolio-image">
-                    <img 
-                        src="IMAGES/Project2.png" 
-                        alt="Project 2"
-                    >
-
-                    <div class="portfolio-overlay">
-                        <a 
-                            href="#" 
-                            class="portfolio-link"
-                            aria-label="View Project"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-
-                <div class="portfolio-content">
-
-                    <h3 class="portfolio-title">
-                        Semantic Similarity Detection System
-                    </h3>
-
-                    <p class="portfolio-description">
-                        Implemented a text-based semantic similarity system using Multilingual E5 Bi-Encoder, Mean Pooling, 
-                        and Cosine Similarity to analyze the similarity and relevance of thesis titles.
-                    </p>
-
-                    <div class="portfolio-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Pytorch</span>
-                        <span class="tag">Sentence Transfomers</span>
-                        <span class="tag">Multilingual E5</span>
-                        <span class="tag">FastApi</span>
-                        <span class="tag">ReactJs</span>
-                        <span class="tag">PostgreSql</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Project 3 -->
-            <div class="portfolio-item fade-in">
-
-                <div class="portfolio-image">
-                    <img 
-                        src="IMAGES/project3.png" 
-                        alt="Project 3"
-                    >
-
-                    <div class="portfolio-overlay">
-                        <a 
-                            href="#" 
-                            class="portfolio-link"
-                            aria-label="View Project"
-                        >
-                            View Project
-                        </a>
-                    </div>
-                </div>
-
-                <div class="portfolio-content">
-
-                    <h3 class="portfolio-title">
-                        Website Portofolio
-                    </h3>
-
-                    <p class="portfolio-description">
-                        Developed a responsive personal portfolio website from scratch using HTML, CSS, and JavaScript without frameworks.
-                    </p>
-
-                    <div class="portfolio-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header cinematic-header"><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button><nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><a class="cinematic-brand" href="#home" aria-label="Lucky Landson home"><span class="brand-pixels" aria-hidden="true"></span>LUCKY LANDSON</a><a class="header-cv" href="assets/documents/Lucky-Landson-CV-2026.pdf" download>Download CV <span aria-hidden="true">+</span></a></header>
+<main id="main">
+<section class="cinematic-hero" id="home" aria-labelledby="hero-title">
+<div class="cinematic-atmosphere" aria-hidden="true"></div><div class="cinematic-orbit" aria-hidden="true"></div>
+<div class="cinematic-topline"><span>SOFTWARE DEVELOPER<br>& PEOPLE PERSON</span><span>BASED IN GRESIK, INDONESIA<br>CURIOUS BY NATURE.</span></div>
+<div class="cinematic-portrait"><img src="assets/photos/lucky-black-jacket-original.png" alt="Lucky Landson wearing a black jacket, shown from head to shoes in the original photograph" width="402" height="1266" fetchpriority="high"></div>
+<h1 class="cinematic-title" id="hero-title"><span>Build.</span><span>Connect.</span><span>Solve.</span></h1>
+<div class="cinematic-descriptions"><p>Turn real needs<br>into working software.</p><p>Make complex ideas clear.<br>Bring people into the process.</p><p>Explore the problem.<br>Find a practical way forward.</p></div>
+<div class="cinematic-intro"><p>Logic meets<br><em>a human side.</em></p><a class="cinematic-work-link" href="#projects">View selected work <span aria-hidden="true">+</span></a></div>
+<div class="cinematic-profile"><span class="eyebrow">LUCKY LANDSON</span><p>Web development.<br>Software engineering.<br>Administration & analysis enthusiast.</p><span class="cinematic-signature" aria-hidden="true">Lucky Landson</span></div>
+<div class="cinematic-bottom"><span>PERSONAL PORTFOLIO © 2026</span><a href="#about">GET TO KNOW ME <span aria-hidden="true">+</span></a><span>TECHNOLOGY WITH A HUMAN PERSPECTIVE.</span></div>
 </section>
+<div class="marquee" aria-label="Web development, software engineering, administration, analysis, and meaningful conversations"><div class="marquee-track" aria-hidden="true"><span>WEB DEVELOPMENT <b>✳</b> SOFTWARE ENGINEERING <b>✳</b> ADMINISTRATION <b>✳</b> ANALYSIS <b>✳</b> GOOD CONVERSATIONS <b>✳</b> </span><span>WEB DEVELOPMENT <b>✳</b> SOFTWARE ENGINEERING <b>✳</b> ADMINISTRATION <b>✳</b> ANALYSIS <b>✳</b> GOOD CONVERSATIONS <b>✳</b> </span></div><button id="motion-toggle" aria-pressed="false" aria-label="Pause moving text"><span aria-hidden="true">Ⅱ</span></button></div>
+<section id="about" class="about section-pad" aria-labelledby="about-title"><div class="section-top"><span class="eyebrow">THE PERSON BEHIND THE CODE</span><span class="tiny-note">A bit of background.</span></div><div class="about-grid"><figure class="about-photo"><img src="assets/photos/cafe.webp" alt="Lucky at a coffee shop" width="720" height="1280" loading="lazy"><figcaption>Curious about technology. Equally curious about people.</figcaption><span class="photo-stamp" aria-hidden="true">ALWAYS<br>LEARNING ✳</span></figure><div class="about-copy"><h2 id="about-title" class="display-heading">UNDERSTAND<br>THE PEOPLE.<br><span class="muted">THEN BUILD<br>THE SOLUTION.</span></h2><p class="lead">I’m Lucky, an Informatics Engineering graduate who likes turning real-world needs into working applications.</p><p>My experience goes from understanding user needs and designing databases to building interfaces and backend functionality. Along the way, I’ve also managed employee records, coordinated daily operations, and led a team.</p><p>That combination shapes how I work: listen first, understand the workflow, and build something useful. I’m growing in software development and exploring practical AI, especially how language models can help us make sense of text.</p><div class="about-facts"><div><strong>Bachelor</strong><span>Informatics Engineering</span></div><div><strong>3.66<span>/4.00</span></strong><span>Graduating GPA</span></div><div><strong>Gresik</strong><span>East Java, Indonesia</span></div></div></div></div></section>
+<section class="human-section section-pad" aria-labelledby="human-title"><div class="section-top"><span class="eyebrow">WHAT I BRING TO THE TABLE</span><span class="eyebrow">TECHNICAL THINKING, HUMAN CONNECTION.</span></div><div class="human-grid"><div class="human-copy"><h2 id="human-title" class="display-heading">GOOD WITH<br>CODE.<br><span class="serif-word">And people.</span></h2><p class="lead">A solution only works when people understand it.</p><p>I enjoy explaining ideas, starting conversations, and approaching new people. Whether I’m presenting a system or exchanging fresh perspectives, I want everyone to feel part of the conversation.</p><div class="strength-list"><div><span aria-hidden="true">✳</span><p><strong>Make the complex feel clear.</strong>Comfortable presenting ideas and explaining how something works.</p></div><div><span aria-hidden="true">✳</span><p><strong>Start with a conversation.</strong>I like connecting with people, listening, and exchanging new insights.</p></div><div><span aria-hidden="true">✳</span><p><strong>Bring the team along.</strong>Hands-on experience leading seven staff, planning shifts, and sharing responsibilities.</p></div></div></div><figure class="human-photo"><img src="assets/photos/conversation.webp" alt="Lucky sitting outside a café" width="719" height="1280" loading="lazy"><figcaption><span>LET’S EXCHANGE IDEAS.</span><span aria-hidden="true">✳</span></figcaption></figure></div></section>
+<section id="education" class="education section-pad" aria-labelledby="education-title"><div class="section-top"><span class="eyebrow">EDUCATION & THESIS</span><span class="tiny-note">A foundation to keep building on.</span></div><div class="education-grid"><h2 id="education-title" class="display-heading">STAY<br><span class="serif-word">curious.</span></h2><div class="education-content"><div class="degree-top"><span class="eyebrow">GRADUATED 2026</span><span class="gpa">3.66 <small>/ 4.00 GPA</small></span></div><h3>Bachelor of Informatics Engineering</h3><p class="university">Universitas Muhammadiyah Gresik</p><div class="thesis"><span class="eyebrow">UNDERGRADUATE THESIS</span><h4>Implementasi Bi-Encoder Multilingual E5 dan Teknik Mean Pooling untuk Deteksi Kemiripan Semantik dan Duplikasi Kontekstual pada Judul Skripsi.</h4><p>Representing thesis titles as vector embeddings to identify potentially overlapping research topics, even when the wording is different.</p><button class="text-button" data-project="semantic">Explore the research <span aria-hidden="true">+</span></button></div></div></div></section>
+<section id="skills" class="skills section-pad" aria-labelledby="skills-title"><div class="section-top"><span class="eyebrow">TOOLS & CAPABILITIES</span><span class="tiny-note">A toolkit that keeps growing.</span></div><div class="skills-layout"><div><h2 id="skills-title" class="display-heading">THE WAY<br>I <span class="serif-word">work.</span></h2><p>From understanding a need<br>to making it work on screen.</p><span class="skills-star" aria-hidden="true">✳</span></div><div class="skill-groups"><div><h3>Programming</h3><p>PHP <span class="skill-note">Primary</span></p><p>JavaScript · Python</p><p>TypeScript <span class="skill-note">Foundational</span></p></div><div><h3>Web & databases</h3><p>HTML · CSS · Bootstrap · MySQL</p><p>Node.js <span class="skill-note">Foundational</span></p></div><div><h3>System & product thinking</h3><p>Requirements analysis · System design</p><p>Relational database design · UI/UX design</p></div><div><h3>AI & language</h3><p>Text embeddings · Vector similarity analysis</p></div><div><h3>People & collaboration</h3><p>GitHub · Team leadership · Task delegation</p><p>Workload planning · Performance evaluation</p></div></div></div></section>
 
-    <!-- Contact Section -->
-<section id="contact" class="contact section">
-    <div class="container">
-        <div class="contact-content">
-            <div class="contact-info fade-in">
+<section id="projects" class="projects section-pad" aria-labelledby="projects-title"><div class="section-top"><span class="eyebrow">SELECTED WORK</span><span class="tiny-note">The work. The thinking. The details.</span></div><div class="projects-heading"><h2 id="projects-title" class="display-heading">LESS TALK.<br>MORE <span class="serif-word">building.</span></h2><p>Practical tools, an exploration in AI,<br>and the stories behind the screens.<br>Select a project to take a closer look.</p></div><div class="project-grid">
+<article class="project project-featured"><button class="project-image project-orange" data-project="mesinstrip" aria-label="View MesinStrip project"><div class="project-image-label"><span>DOCUMENT WORKFLOW</span><span>PROJECT-BASED WORK</span></div><div class="browser-frame"><div class="browser-chrome"><i></i><i></i><i></i><span>MesinStrip / document workspace</span></div><img src="assets/projects/mesinstrip.webp" alt="MesinStrip document editing and strip configuration workspace" width="1400" height="788" loading="lazy"></div><span class="image-action">VIEW PROJECT <span aria-hidden="true">+</span></span></button><div class="project-caption"><div><span class="eyebrow">PYTHON / FASTAPI / DOCUMENT AUTOMATION</span><h3>MesinStrip</h3><p>Notarial document formatting for Kantor Notaris &amp; PPAT Lolitawati, SH, M.Kn, with interactive previews and PDF or editable DOCX export.</p></div><button class="round-button" data-project="mesinstrip" aria-label="View MesinStrip details">+</button></div></article>
+<article class="project"><button class="project-image project-lilac" data-project="semantic" aria-label="View Semantic Similarity project"><div class="project-image-label"><span>AI & NATURAL LANGUAGE PROCESSING</span><span>THESIS PROJECT</span></div><div class="browser-frame"><div class="browser-chrome"><i></i><i></i><i></i><span>Semantic similarity / thesis titles</span></div><img src="assets/projects/semantic.webp" alt="Semantic similarity system showing a thesis title search interface" width="1400" height="662" loading="lazy"></div><span class="image-action">VIEW PROJECT <span aria-hidden="true">+</span></span></button><div class="project-caption"><div><span class="eyebrow">PYTHON / MULTILINGUAL E5 / MEAN POOLING</span><h3>Different words.<br>Similar meaning.</h3><p>Exploring semantic similarity and contextual duplication in thesis titles.</p></div><button class="round-button" data-project="semantic" aria-label="View semantic similarity details">+</button></div></article>
+<article class="project"><button class="project-image project-sage" data-project="board" aria-label="View Digital Information Board project"><div class="project-image-label"><span>INTERNAL COMMUNICATION</span><span>INTERNSHIP PROJECT</span></div><div class="browser-frame"><div class="browser-chrome"><i></i><i></i><i></i><span>Digital information board / employee portal</span></div><img src="assets/projects/board.webp" alt="Digital Information Board employee portal and admin control interface" width="1400" height="662" loading="lazy"></div><span class="image-action">VIEW PROJECT <span aria-hidden="true">+</span></span></button><div class="project-caption"><div><span class="eyebrow">PHP / BOOTSTRAP / MYSQL</span><h3>Information,<br>in the right place.</h3><p>A central home for internal announcements, with structured content management.</p></div><button class="round-button" data-project="board" aria-label="View Digital Information Board details">+</button></div></article>
+</div></section>
+<section id="experience" class="experience section-pad" aria-labelledby="experience-title"><div class="section-top"><span class="eyebrow">EXPERIENCE</span><span class="tiny-note">Different roles. A connected perspective.</span></div><h2 id="experience-title" class="display-heading">BUILT IN THE<br>REAL WORLD.</h2><div class="experience-list"><article class="experience-row"><div class="experience-date">2026<span>Project-based engagement</span></div><div><h3>Software Developer</h3><p class="company">Kantor Notaris &amp; PPAT Lolitawati, SH, M.Kn</p><p>Developed MesinStrip to automate notarial document formatting, covering requirements, architecture, the interface, backend, and document engine. Integrated editable DOCX processing and layout validation for documents up to 150 pages, with HTTPS deployment through Cloudflare Tunnel.</p><span class="experience-detail">Python · FastAPI · PyMuPDF · LibreOffice · SuperDoc · Docker</span><button class="text-button" data-project="mesinstrip">View project details <span aria-hidden="true">+</span></button></div><span class="role-tag">PROJECT-BASED</span></article><article class="experience-row"><div class="experience-date">AUG — DEC 2025<span>Gresik, East Java</span></div><div><h3>Full-Stack Developer Intern</h3><p class="company">PT Sekar Putra Daerah</p><p>Developed a Digital Information Board from requirements and system design to a responsive interface, PHP backend, MySQL database, testing, and deployment.</p><span class="experience-detail">PHP · JavaScript · Bootstrap · MySQL</span><button class="text-button" data-project="board">View project details <span aria-hidden="true">+</span></button></div><span class="role-tag">DEVELOPMENT</span></article><article class="experience-row"><div class="experience-date">AUG — DEC 2025<span>Alongside internship</span></div><div><h3>Administrative Staff</h3><p class="company">PT Sekar Putra Daerah</p><p>Managed personnel records for approximately 300 employees, verified payroll inputs, calculated salaries, and prepared employee payslips.</p></div><span class="role-tag">ADMINISTRATION</span></article><article class="experience-row"><div class="experience-date">JUL 2023 — JUL 2024<span>Gresik, East Java</span></div><div><h3>Head Barista</h3><p class="company">Unice Cafe</p><p>Led seven staff across the barista and kitchen teams. Planned shifts, delegated tasks, evaluated performance, and maintained daily product and service standards.</p></div><span class="role-tag">LEADERSHIP</span></article></div></section>
 
-                <h2 class="section-title">Contact Me</h2>
 
-                <p class="contact-description">
-                    I'm always open to new opportunities, collaborations, and meaningful conversations.
-                    Feel free to reach out and connect with me.
-                </p>
 
-                <div class="contact-details">
 
-                    <div class="contact-item">
-                        <span class="contact-label">Email</span>
-                        <a href="mailto:luckylandson7802@gmail.com" class="contact-link">
-                            luckylandson7802@gmail.com
-                        </a>
-                    </div>
-
-                </div>
-
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/lucky-landson" 
-                    class="social-link" 
-                    aria-label="LinkedIn"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                     LinkedIn
-                    </a>
-
-                    <a href="https://www.instagram.com/luckylandson_/" 
-                    class="social-link" 
-                    aria-label="Instagram"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    Instagram
-                    </a>
-
-                    <a href="https://www.tiktok.com/@luckylandsonn"
-                    class="social-link"
-                    aria-label="TikTok"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    TikTok
-                    </a>
-
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <p class="footer-text">&copy; 2026 Lucky Landson. All rights reserved.</p>
-                </div>
-                <div class="footer-right">
-                    <nav class="footer-nav">
-                        <a href="#home" class="footer-link">Home</a>
-                        <a href="#about" class="footer-link">About</a>
-                        <a href="#portfolio" class="footer-link">Portfolio</a>
-                        <a href="#contact" class="footer-link">Contact</a>
-                    </nav>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<section id="contact" class="contact section-pad" aria-labelledby="contact-title"><div class="section-top"><span class="eyebrow">HAVE A PROJECT, AN OPPORTUNITY, OR A FRESH PERSPECTIVE?</span><span class="eyebrow">I’D LOVE TO HEAR IT.</span></div><a class="contact-heading" href="mailto:luckylandson7802@gmail.com"><h2 id="contact-title">LET’S TALK<span aria-hidden="true">✳</span></h2></a><div class="contact-bottom"><div><p>Good things often start<br>with a simple hello.</p><a class="email-link" href="mailto:luckylandson7802@gmail.com">luckylandson7802@gmail.com</a></div><div class="contact-links"><a href="https://www.linkedin.com/in/lucky-landson" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/LuckyLandson" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.instagram.com/luckylandson_/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="assets/documents/Lucky-Landson-CV-2026.pdf" download>Download CV</a></div></div></section>
+</main>
+<footer class="site-footer"><a class="wordmark" href="#home">LUCKY<span aria-hidden="true">✳</span></a><span>© <span id="year">2026</span> LUCKY LANDSON</span><a href="#home">BACK TO TOP</a></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-toolbar"><span class="eyebrow">A CLOSER LOOK</span><button id="close-project" class="dialog-close" aria-label="Close project details">Close <span aria-hidden="true">×</span></button></div><div id="project-detail"></div></dialog>
+</body></html>
